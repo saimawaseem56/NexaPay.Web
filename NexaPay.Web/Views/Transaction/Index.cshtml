@@ -1,0 +1,107 @@
+﻿@model IEnumerable<NexaPay.Web.ViewModels.TransactionViewModel>
+
+@{
+    ViewData["Title"] = "Transaction History";
+}
+
+
+<div class="container mt-5">
+
+    <h2 class="text-primary mb-4">
+        Transaction History
+    </h2>
+
+
+    <div class="card shadow border-0 rounded-4">
+
+        <div class="card-body">
+
+
+            @if (!Model.Any())
+            {
+                <div class="alert alert-info">
+                    No transactions found.
+                </div>
+            }
+            else
+            {
+
+                <table class="table table-hover">
+
+                    <thead class="table-primary">
+
+                        <tr>
+                            <th>
+                                Type
+                            </th>
+
+                            <th>
+                                Amount
+                            </th>
+
+                            <th>
+                                Method
+                            </th>
+
+                            <th>
+                                Date
+                            </th>
+
+                            <th>
+                                Status
+                            </th>
+
+                        </tr>
+
+                    </thead>
+
+
+                    <tbody>
+
+                        @foreach (var item in Model)
+                        {
+                            <tr>
+
+                                <td>
+                                    @item.Type
+                                </td>
+
+
+                                <td>
+                                    Rs. @item.Amount
+                                </td>
+
+
+                                <td>
+                                    @item.Method
+                                </td>
+
+
+                                <td>
+                                    @item.Date?.ToString("dd MMM yyyy hh:mm tt")
+                                </td>
+
+
+                                <td>
+                                    <span class="badge bg-success">
+                                        @item.Status
+                                    </span>
+                                </td>
+
+                            </tr>
+                        }
+
+                    </tbody>
+
+
+                </table>
+
+            }
+
+
+        </div>
+
+    </div>
+
+
+</div>

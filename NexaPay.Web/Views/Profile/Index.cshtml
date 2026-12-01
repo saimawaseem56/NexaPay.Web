@@ -1,0 +1,96 @@
+﻿@model NexaPay.Web.Models.Customer
+
+@{
+    ViewData["Title"] = "My Profile";
+}
+
+
+<div class="container mt-5">
+
+    <div class="row justify-content-center">
+
+        <div class="col-md-6">
+
+
+            <div class="card shadow border-0 rounded-4">
+
+                <div class="card-body p-5">
+
+
+                    <h2 class="text-center text-primary mb-4">
+                        My Profile
+                    </h2>
+
+
+                    <hr />
+
+
+                    <h5>
+                        Name
+                    </h5>
+
+                    <p>
+                        @Model.FullName
+                    </p>
+
+
+
+                    <h5>
+                        Email
+                    </h5>
+
+                    <p>
+                        @Model.Email
+                    </p>
+
+
+
+                    <h5>
+                        Phone
+                    </h5>
+
+                    <p>
+                        @Model.Phone
+                    </p>
+
+
+
+                    <h5>
+                        Account Created
+                    </h5>
+
+                    <p>
+                        @Model.CreatedDate?.ToString("dd MMM yyyy")
+                    </p>
+
+
+
+                    <h5>
+                        Status
+                    </h5>
+
+                    <p>
+                        @(Model.IsActive == true ? "Active" : "Inactive")
+                    </p>
+
+
+                    <!-- Edit Profile Button -->
+                    <a asp-action="Edit"
+                       class="btn btn-primary">
+                        Edit Profile
+                    </a>
+                    <a asp-action="ChangePassword"
+                       class="btn btn-warning">
+                        Change Password
+                    </a>
+
+                </div>
+
+            </div>
+
+
+        </div>
+
+    </div>
+
+</div>

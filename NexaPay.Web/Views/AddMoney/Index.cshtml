@@ -1,0 +1,59 @@
+﻿@{
+    ViewData["Title"] = "Add Money";
+}
+
+<div class="container mt-5">
+
+    <h2>Add Money</h2>
+
+    <form asp-action="Index" method="post">
+        @Html.AntiForgeryToken()
+        <div class="mb-3">
+            <label class="form-label">
+                Amount
+            </label>
+            <input type="number"
+                   name="amount"
+                   class="form-control"
+                   placeholder="Enter amount"
+                   min="1"
+                   required />
+
+        </div>
+
+
+        <div class="mb-3">
+
+            <label class="form-label">
+                Payment Method
+            </label>
+
+            <select name="paymentMethod"
+                    class="form-control">
+
+                <option value="JazzCash">
+                    JazzCash
+                </option>
+
+                <option value="EasyPaisa">
+                    EasyPaisa
+                </option>
+
+                <option value="Bank Transfer">
+                    Bank Transfer
+                </option>
+
+            </select>
+
+        </div>
+
+
+        <button type="submit"
+                class="btn btn-success">
+            Add Money
+        </button>
+
+
+    </form>
+
+</div>

@@ -1,0 +1,62 @@
+﻿:root {
+    --primary: #00BFA6;
+    --secondary: #0A2540;
+    --light: #F8FAFC;
+    --dark: #1E293B;
+    --white: #ffffff;
+}
+
+body {
+    background: #F5F7FA;
+    font-family: 'Segoe UI',sans-serif;
+}
+
+.navbar {
+    background: var(--secondary) !important;
+}
+
+.navbar-brand {
+    font-size: 30px;
+    font-weight: bold;
+    color: white !important;
+}
+
+.nav-link {
+    color: white !important;
+    margin-left: 15px;
+}
+
+.btn-primary {
+    background: var(--primary);
+    border: none;
+}
+
+    .btn-primary:hover {
+        background: #00a08b;
+    }
+
+.hero {
+    padding: 90px 0;
+}
+
+    .hero h1 {
+        font-size: 58px;
+        font-weight: 700;
+    }
+
+    .hero p {
+        font-size: 20px;
+        color: #666;
+    }
+
+.feature-card {
+    background: white;
+    border-radius: 15px;
+    padding: 35px;
+    box-shadow: 0 10px 30px rgba(0,0,0,.08);
+    transition: .3s;
+}
+
+    .feature-card:hover {
+        transform: translateY(-8px);
+    }
